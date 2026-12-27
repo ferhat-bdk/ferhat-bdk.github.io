@@ -12,3 +12,11 @@ platforms :windows, :jruby do
 end
 
 gem "wdm", "~> 0.2.0", :platforms => [:windows]
+
+#----------------------
+
+gem "csv"
+gem "base64"
+gem "logger"
+gem "bigdecimal"
+gem "erb"

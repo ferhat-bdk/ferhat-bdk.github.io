@@ -1,5 +1,5 @@
 ---
-title: "İlk CTF Blogum: TryHackMe Ignite Walkthrough"
+title: "My First CTF Blog: TryHackMe Ignite Walkthrough"
 date: 2026-07-26 03:16:00 -0400
 categories: [CTF, TryHackMe]
 tags: [tryhackme, fuel-cms, privilege-escalation, nmap, ctf-walkthrough, ethical-hacking]

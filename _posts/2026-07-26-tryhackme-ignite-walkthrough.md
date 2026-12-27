@@ -1,11 +1,11 @@
 ---
 title: "İlk CTF Blogum: TryHackMe Ignite Walkthrough"
 date: 2026-07-26 03:16:00 -0400
-categories: [CTF, Local Machines]
+categories: [CTF, TryHackMe]
 tags: [tryhackme, fuel-cms, privilege-escalation, nmap, ctf-walkthrough, ethical-hacking]
 ---
 
-![Ignite machine preview](/assets/img/posts/ignite/1_K3CSTlYtL3IpXqj4rJ1NJg.webp)
+![Ignite machine preview](/assets/img/posts/ignite/ignite.webp)
 
 Hello! In this post, I walk through the Ignite machine step by step—the one I solved on the very day I launched my blog. It’s an easy-rated box focused on a web application vulnerability.
 
@@ -137,3 +137,4 @@ I checked my privileges with id and whoami, then grabbed the final flag from /ro
 ## What I Learned
 
 Public exploits found online rarely work “out of the box”—they usually need minor tweaks, and that’s right where my Python skills came in handy.
+
